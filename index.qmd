@@ -16,10 +16,12 @@ Cette page rassemble l'ensemble des supports de présentation des conférences, 
 
 ---
 
+
 ## 2026
 
 | Titre | Événement | Lien |
 |-------|-----------|------|
+| Formation IA 2026 - 2027 | Séance 4 : Atelier pratique d’analyse critique des productions et des usages de l’IA | [Voir](FormationIA-2026-4.html) |
 | Fête de la science 2026 – Saveurs savantes | Usages des intelligences artificielles pour le développement des intelligences collectives – Université Paris 8, octobre 2026 | [Voir](FeteDeLaScience-2026.html) |
 | IA IV 2026 – Intelligence Artificielle & Informatique Verte | Vers une écosophie des existences informationnelles à l’ère de l’IA – Université Paris 8, septembre 2026 | [Voir](ia-iv-humain-2026.html) |
 | Audition promotion interne | Université Paris 8, 29 juin 2026 | [Voir](repyramidageSamSzo.html) |
