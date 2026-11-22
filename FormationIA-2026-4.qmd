@@ -41,10 +41,10 @@ format:
 
 ## Version dynamique
 
-[Voir en plein écran](fete-science-2026/slide.html){target="_blank"}
+[Voir en plein écran](https://chaoticumseminario.humanum-p8.fr/public/suivre?run=e9d8a1c7-048f-4720-810e-ad556a86c01a){target="_blank"}
 
 ```{=html}
-<iframe width="800" height="600" src="ia-iv-humain-2026/slide.html" title="Support de présentation"></iframe>
+<iframe width="800" height="600" src="https://chaoticumseminario.humanum-p8.fr/public/suivre?run=e9d8a1c7-048f-4720-810e-ad556a86c01a" title="Support de présentation"></iframe>
 ```
 
 {{< pagebreak >}}
