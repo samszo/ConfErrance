@@ -1,0 +1,74 @@
+---
+lightbox: true
+title: "Fête de la science 2026"
+subtitle: "Saveurs savantes"
+date: "05/10/2026"
+author:
+  - name: Claire Larsonneur
+    affiliation: EA 1569 Transferts critiques anglophones - Université Paris 8
+    orcid: 0000-0002-5129-5844
+  - name: Samuel Szoniecky
+    affiliation: Laboratoire Paragraphe - Université Paris 8
+    orcid: 0000-0002-7643-3342
+
+citeproc: true
+
+number-sections: true
+
+format: 
+  html: 
+    theme: default
+    search: true
+    toc: true
+    number-sections: false
+    number-depth: 4
+    comments:
+      hypothesis: true
+---
+
++---------------------+---------------------+---------------------+
+|                     |                     |                     |
++---------------------+---------------------+---------------------+
+
+# Formation IA 2026 - 2027
+
+## Séance 4 : Atelier pratique d’analyse critique des productions et des usages de l’IA
+
++----------------------+----------------------+----------------------+
+|                      |                      |                      |
++======================+======================+======================+
++----------------------+----------------------+----------------------+
+
+## Version dynamique
+
+[Voir en plein écran](fete-science-2026/slide.html){target="_blank"}
+
+```{=html}
+<iframe width="800" height="600" src="ia-iv-humain-2026/slide.html" title="Support de présentation"></iframe>
+```
+
+{{< pagebreak >}}
+
+## Les points clefs
+
+-   identification des hallucinations, des erreurs factuelles et des réponses plausibles, mais incorrectes ;
+
+-   analyse des biais liés aux données d’entraînement, aux modèles et aux contenus générés ;
+
+-   compréhension de la variabilité des réponses selon les outils, les modèles et la formulation des requêtes ;
+
+-   analyse de l’influence du contexte, des exemples, des consignes et des paramètres de génération ;
+
+-   identification des limites en matière de raisonnement, de calcul et de contextualisation ;
+
+-   vérification des résultats, des sources, des citations et des références ;
+
+-   comparaison des réponses produites par différents outils et modèles ;
+
+-   évaluation de la pertinence du recours à l’IA selon le besoin et sa valeur ajoutée ;
+
+-   comparaison avec des outils classiques, notamment lorsque ceux-ci répondent au besoin de manière plus simple et plus sobre ;
+
+-   prise en compte des impacts environnementaux et socio-économiques ;
+
+-   choix raisonné entre utiliser, limiter ou ne pas utiliser l’IA.
