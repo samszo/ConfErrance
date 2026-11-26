@@ -1,0 +1,36 @@
+---
+lightbox: true
+title: "Esprit critique et IA – Journée de clôture du GTnum #GenIAL"
+subtitle: "Table ronde 2 · Quand l’IA fait à notre place : que devient le sens d’apprendre ?"
+date: "26/11/2026"
+author:
+  - name: Samuel Szoniecky
+    affiliation: Laboratoire Paragraphe - Université Paris 8
+    orcid: 0000-0002-7643-3342
+
+citeproc: true
+
+number-sections: true
+
+format: 
+  html: 
+    theme: default
+    search: true
+    toc: true
+    number-sections: false
+    number-depth: 4
+    comments:
+      hypothesis: true
+---
+
+| ![](docs/img/logo_paris8_Couleurs.png){height=100} | ![](docs/img/logo-para-outlines.png){height=100} | ![](docs/img/qrcode_samszo.github.io.png){height=120} |
+|-----------|-----------|-----------|
+
+
+## Présentation Samuel Szoniecky
+
+[Voir en plein écran](https://chaoticumseminario.humanum-p8.fr/public/suivre?run=e9d8a1c7-048f-4720-810e-ad556a86c01a){target="_blank"}
+
+```{=html}
+<iframe width="800" height="600" src="https://chaoticumseminario.humanum-p8.fr/public/suivre?run=e9d8a1c7-048f-4720-810e-ad556a86c01a" title="Support de présentation"></iframe>
+```

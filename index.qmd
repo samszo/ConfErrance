@@ -21,6 +21,7 @@ Cette page rassemble l'ensemble des supports de présentation des conférences, 
 
 | Titre | Événement | Lien |
 |-------|-----------|------|
+| Esprit critique et IA – Journée de clôture du GTnum #GenIAL – Jeudi 26 novembre 2026 | Table ronde 2 · Quand l’IA fait à notre place : que devient le sens d’apprendre ? | [Voir](GTnumGenialFinal.html) |
 | Formation IA 2026 - 2027 | Séance 4 : Atelier pratique d’analyse critique des productions et des usages de l’IA | [Voir](FormationIA-2026-4.html) |
 | Fête de la science 2026 – Saveurs savantes | Usages des intelligences artificielles pour le développement des intelligences collectives – Université Paris 8, octobre 2026 | [Voir](FeteDeLaScience-2026.html) |
 | IA IV 2026 – Intelligence Artificielle & Informatique Verte | Vers une écosophie des existences informationnelles à l’ère de l’IA – Université Paris 8, septembre 2026 | [Voir](ia-iv-humain-2026.html) |
