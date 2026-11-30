@@ -26,10 +26,13 @@ format:
       hypothesis: true
 ---
 
-| ![](docs/img/logo_paris8_Couleurs.png){height=100} | ![](docs/img/logo-transcrit.png){height=100} | ![](docs/img/logo-para-outlines.png){height=100} | ![](docs/img/qrcode_samszo.github.io.png){height=120} |
+| ![](docs/img/logo_paris8_Couleurs.png){height=80} | ![](docs/img/logo-transcrit.png){height=80} | ![](docs/img/logo-para-outlines.png){height=80} | ![](docs/img/qrcode_samszo.github.ioFormationIA-2026-4.png){height=120} |
 |-----------|-----------|-----------|-----------|
 
 ## Présentation Claire Larsonneur
+```{=html}
+<embed src="docs/formationIA-2026-4/23novFormationIA_ClaireLarsonneur.pdf" width="800px" height="600px" />
+```
 
 
 ## Présentation Samuel Szoniecky
