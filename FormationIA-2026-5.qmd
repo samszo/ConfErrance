@@ -1,0 +1,62 @@
+---
+lightbox: true
+title: "Formation IA 2026 - 2027"
+subtitle: "Séance 5 : Usages étudiants, apprentissages et autonomie intellectuelle"
+date: "23/11/2026"
+author:
+  - name: Nada Chaar
+    affiliation: CIRCEFT-ESCOL
+    orcid: 0009-0005-9427-7274
+  - name: Baptiste Jacquet
+    affiliation: Laboratoire CHArt
+    orcid: 0000-0001-5310-2789
+  - name: Claire Larsonneur
+    affiliation: EA 1569 Transferts critiques anglophones
+    orcid: 0000-0002-5129-5844
+  - name: Samuel Szoniecky
+    affiliation: Laboratoire Paragraphe
+    orcid: 0000-0002-7643-3342
+
+citeproc: true
+
+number-sections: true
+
+format: 
+  html: 
+    theme: default
+    search: true
+    toc: true
+    number-sections: false
+    number-depth: 4
+    comments:
+      hypothesis: true
+---
+
+| ![](docs/img/logo_paris8_Couleurs.png){height=80} | ![](docs/img/logo-CIRCEFT-ESCOL.png){height=80} | ![](docs/img/logo-chart2.png){height=80} | ![](docs/img/logo-transcrit.png){height=80} | ![](docs/img/logo-para-outlines.png){height=80} | ![](docs/img/qrcode_samszo.github.ioFormationIA-2026-4.png){height=120} |
+|-----------|-----------|-----------|-----------|-----------|-----------|
+
+## Présentation Nada Chaar
+
+## Baptiste Jacquet
+
+## Présentation Claire Larsonneur
+
+## Présentation Samuel Szoniecky
+
+[Voir en plein écran](formationIA-2026-5/slide.html){target="_blank"}
+
+```{=html}
+<iframe width="800" height="600" src="formationIA-2026-5/slide.html" title="Support de présentation"></iframe>
+```
+
+
+## Les points clefs
+
+-   principaux usages de l’IA par les étudiants ;
+-   aide à la rédaction, synthèse, traduction, recherche documentaire et génération de code ;
+-   distinction entre assistance et substitution au travail de l’étudiant ;
+-   impacts sur l’écriture, le raisonnement, la mémorisation et l’apprentissage ;
+-   risques de dépendance et de perte d’autonomie intellectuelle ;
+-   accompagnement des étudiants vers des usages critiques et responsables.
+
+Cette séance peut associer des résultats d’enquêtes, des exemples concrets et des témoignages d’enseignants ou d’étudiants.

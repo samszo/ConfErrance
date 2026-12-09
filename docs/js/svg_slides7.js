@@ -128,7 +128,7 @@ function svg_slides(s,delay,outFct) {
 	      });    		
     
     //cache les éléments à cacher
-    var gs = svg.selectAll(".cache").style("opacity", 0);
+    var gs = svg.selectAll(".cache").style("visibility", "hidden");
     //affiche les rideaux
 	svg.selectAll(".rideau").style("fill-opacity", 1);
     
@@ -220,11 +220,11 @@ function changeNavig(numIma){
 }
 
 function showCache(id){
-	d3.select("#"+id).style("opacity", 1);	
+	d3.select("#"+id).style("visibility", "visible");	
 }
 
 function cache(id){
-	d3.select("#"+id).style("opacity", 0);	
+	d3.select("#"+id).style("visibility", "hidden");	
 }
 
 /* https://developers.google.com/youtube/iframe_api_reference?hl=fr
