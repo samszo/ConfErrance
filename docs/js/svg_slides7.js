@@ -316,3 +316,11 @@ function getParamUrl(param) {
 	}
 	return vars;
 }
+// pont avec le lecteur chaoticumSeminario quand la présentation est affichée dans un iframe
+// (signale la navigation pour l'enregistrement de la séance, applique les commandes du rejeu)
+(function () {
+	if (window.parent === window) return;
+	var me = document.currentScript, b = document.createElement("script");
+	b.src = (me && me.src ? me.src.replace(/[^\/]*$/, "") : "../js/") + "chaoticum_bridge.js";
+	document.head.appendChild(b);
+})();
