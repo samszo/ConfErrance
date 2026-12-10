@@ -10,8 +10,12 @@
         closeWebPage                fenêtre de la page web fermée
         playSon      { url }        son lancé
         soundClose                  lecteur de son fermé
+        encadre      { id | k }     élément encadré de vert (svg_slides7.js : encadre(this))
+        decadre      { id | k }     cadre retiré (decadre(this))
+        scroll       { x, y, id | k }  défilement de la page (sans id ni k) ou d'un élément, à la fin du geste
+    Un élément sans id est désigné par k, son rang dans document.querySelectorAll(ALL).
     Au rejeu, exécute les commandes reçues ({ chaoticum: "svg-slides-command", command, ... }) :
-    les mêmes, plus click { n } (n-ième élément [onclick] du SVG) et mute { muted }.
+    les mêmes (scroll, encadre, decadre compris), plus click { n } (n-ième élément [onclick] du SVG) et mute { muted }.
 
     Chargé automatiquement par svg_slides*.js quand la page est dans un iframe ; sans effet sinon.
 */
@@ -34,6 +38,22 @@
 	};
 	var absolute = function (url) { return new URL(String(url), location.href).href; };
 
+	// désignation d'un élément : son id, sinon son rang dans le document (cadres verts exclus : leur ajout
+	// ne décale pas les rangs)
+	var ALL = "*:not(.encadre-vert)";
+	var target = function (el) {
+		if (typeof el === "string") return validId(el) ? { id: el } : null;
+		if (!el || el.nodeType !== 1) return null;
+		if (validId(el.id)) return { id: el.id };
+		var k = Array.prototype.indexOf.call(document.querySelectorAll(ALL), el);
+		return k >= 0 ? { k: k } : null;
+	};
+	var resolve = function (m) {
+		if (validId(m.id)) return document.getElementById(m.id);
+		if (Number.isInteger(m.k) && m.k >= 0) return document.querySelectorAll(ALL)[m.k] || null;
+		return null;
+	};
+
 	// remplace une fonction globale de svg_slides par une version qui prévient le lecteur
 	// (les onclick du SVG et les appels internes passent par la variable globale)
 	var wrap = function (name, after) {
@@ -48,6 +68,26 @@
 	wrap("cache", function (id) { if (validId(id)) send("cache", { id: id }); });
 	wrap("showWebPage", function (url) { if (validUrl(url)) { webOpen = true; send("showWebPage", { url: absolute(url) }); watchW2popup(); } });
 	wrap("playSon", function (url) { if (validUrl(url)) send("playSon", { url: absolute(url) }); });
+	wrap("encadre", function (el) { var t = target(el); if (t) send("encadre", t); });
+	wrap("decadre", function (el) { var t = target(el); if (t) send("decadre", t); });
+
+	// défilements : un message par geste (position atteinte 400 ms après le dernier événement scroll)
+	var scrollEl = null, scrollTimer = null;
+	var flushScroll = function () {
+		clearTimeout(scrollTimer); scrollTimer = null;
+		var el = scrollEl, box = el || document.scrollingElement || document.documentElement;
+		var t = el ? target(el) : {};
+		if (!t || !box) return;
+		t.x = Math.round(box.scrollLeft); t.y = Math.round(box.scrollTop);
+		send("scroll", t);
+	};
+	document.addEventListener("scroll", function (e) {
+		var el = e.target === document || e.target === document.documentElement || e.target === document.body ? null : e.target;
+		if (scrollTimer && el !== scrollEl) flushScroll();
+		scrollEl = el;
+		clearTimeout(scrollTimer);
+		scrollTimer = setTimeout(flushScroll, 400);
+	}, true);
 
 	// fermeture de la page web, quelle que soit la fenêtre utilisée par la présentation
 	var closed = function () { if (webOpen) { webOpen = false; send("closeWebPage"); } };
@@ -106,6 +146,13 @@
 				case "click": {
 					var els = document.querySelectorAll("svg [onclick]"), el = els[Number(m.n)];
 					if (el) el.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+					break;
+				}
+				case "encadre": case "decadre": { var el = resolve(m); if (el && typeof window[m.command] === "function") window[m.command](el); break; }
+				case "scroll": {
+					var x = Number(m.x) || 0, y = Number(m.y) || 0;
+					if (m.id === undefined && m.k === undefined) window.scrollTo(x, y);
+					else { var box = resolve(m); if (box) { box.scrollLeft = x; box.scrollTop = y; } }
 					break;
 				}
 				case "mute": muted = !!m.muted; setMuted(muted); break;

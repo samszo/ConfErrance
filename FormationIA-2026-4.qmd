@@ -26,7 +26,7 @@ format:
       hypothesis: true
 ---
 
-| ![](docs/img/logo_paris8_Couleurs.png){height=80} | ![](docs/img/logo-transcrit.png){height=80} | ![](docs/img/logo-para-outlines.png){height=80} | ![](docs/img/qrcode_samszo.github.ioFormationIA-2026-4.png){height=120} |
+| ![](img/logo_paris8_Couleurs.png){height=80} | ![](img/logo-transcrit.png){height=80} | ![](img/logo-para-outlines.png){height=80} | ![](img/qrcode_samszo.github.ioFormationIA-2026-4.png){height=120} |
 |-----------|-----------|-----------|-----------|
 
 ## Présentation Claire Larsonneur

@@ -227,6 +227,47 @@ function cache(id){
 	d3.select("#"+id).style("visibility", "hidden");	
 }
 
+// encadre un élément du SVG d'un rectangle vert (ex. onclick="encadre(this)") ; decadre(this) le retire
+// (accepte aussi l'id de l'élément). Les cadres sont dans un groupe ajouté à la fin du SVG, au-dessus du reste.
+function encadre(el){
+	el = typeof el === "string" ? document.getElementById(el) : el;
+	if (!el || typeof el.getBBox !== "function" || !svg || el.__encadre) return;
+	var root = svg.node(), b, m;
+	try {
+		b = el.getBBox();
+		// passage des coordonnées de l'élément à celles du SVG (transformations des groupes parents comprises)
+		m = root.getScreenCTM().inverse().multiply(el.getScreenCTM());
+	} catch (e) { return; }
+	var ns = "http://www.w3.org/2000/svg", g = root.querySelector("g.encadre-vert");
+	if (!g) {
+		g = document.createElementNS(ns, "g");
+		g.setAttribute("class", "encadre-vert");
+		g.setAttribute("pointer-events", "none");
+		root.appendChild(g);
+	}
+	var pad = Math.max(b.width, b.height) * 0.03, r = document.createElementNS(ns, "rect");
+	r.setAttribute("class", "encadre-vert");
+	r.setAttribute("x", b.x - pad);
+	r.setAttribute("y", b.y - pad);
+	r.setAttribute("width", b.width + 2 * pad);
+	r.setAttribute("height", b.height + 2 * pad);
+	r.setAttribute("rx", pad);
+	r.setAttribute("transform", "matrix(" + [m.a, m.b, m.c, m.d, m.e, m.f].join(" ") + ")");
+	r.setAttribute("fill", "none");
+	r.setAttribute("stroke", "#00b050");
+	r.setAttribute("stroke-width", "4");
+	// épaisseur constante quel que soit le zoom de la vue
+	r.setAttribute("vector-effect", "non-scaling-stroke");
+	g.appendChild(r);
+	el.__encadre = r;
+}
+function decadre(el){
+	el = typeof el === "string" ? document.getElementById(el) : el;
+	if (!el || !el.__encadre) return;
+	el.__encadre.remove();
+	delete el.__encadre;
+}
+
 /* https://developers.google.com/youtube/iframe_api_reference?hl=fr
 // 2. This code loads the IFrame Player API code asynchronously.
 var tag = document.createElement('script');

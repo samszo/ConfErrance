@@ -32,12 +32,12 @@ format:
       hypothesis: true
 ---
 
-| ![](docs/img/logo_paris8_Couleurs.png){height=80} | ![](docs/img/logo-CIRCEFT-ESCOL.png){height=80} | ![](docs/img/logo-chart2.png){height=80} | ![](docs/img/logo-transcrit.png){height=80} | ![](docs/img/logo-para-outlines.png){height=80} | ![](docs/img/qrcode_samszo.github.ioFormationIA-2026-4.png){height=120} |
+| ![](img/logo_paris8_Couleurs.png){height=80} | ![](img/logo-CIRCEFT-ESCOL.png){height=80} | ![](img/logo-chart2.png){height=80} | ![](img/logo-transcrit.png){height=80} | ![](img/logo-para-outlines.png){height=80} | ![](img/qrcode_samszo.github.ioFormationIA2026-5.png){height=120} |
 |-----------|-----------|-----------|-----------|-----------|-----------|
 
 ## Présentation Nada Chaar
 
-## Baptiste Jacquet
+## Présentation Baptiste Jacquet
 
 ## Présentation Claire Larsonneur
 

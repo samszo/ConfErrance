@@ -28,7 +28,7 @@ format:
 ## Université Vincennes - Saint-Denis Paris 8
  
 
-| ![](docs/img/logo_paris8_Couleurs.png) | ![](docs/img/logo-para-outlines.png) | ![](docs/HDR/bit.ly_49Xy093.png) |
+| ![](img/logo_paris8_Couleurs.png) | ![](img/logo-para-outlines.png) | ![](docs/HDR/bit.ly_49Xy093.png) |
 |-----------|-----------|-----------|
 
 # Audition pour la promotion interne {.unnumbered}

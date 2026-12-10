@@ -29,7 +29,7 @@ format:
 
 |  |  |  |  |
 |----|----|----|----|
-| ![](docs/img/logo_paris8_Couleurs.png){height="60"} | ![](docs/img/logo-para.svg){height="60"} | ![](docs/img/logo-artec.png){height="60"} | ![](docs/img/Rochester_Institute_of_Technology_seal.svg){height="60"} |
+| ![](img/logo_paris8_Couleurs.png){height="60"} | ![](img/logo-para.svg){height="60"} | ![](img/logo-artec.png){height="60"} | ![](img/Rochester_Institute_of_Technology_seal.svg){height="60"} |
 
 # Transnational Digital Creation Workshop 2025
 

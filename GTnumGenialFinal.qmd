@@ -23,7 +23,7 @@ format:
       hypothesis: true
 ---
 
-| ![](docs/img/logo_paris8_Couleurs.png){height=100} | ![](docs/img/logo-para-outlines.png){height=100} | ![](docs/img/qrcode_samszo.github.ioGTNumGenial.png){height=120} |
+| ![](img/logo_paris8_Couleurs.png){height=100} | ![](img/logo-para-outlines.png){height=100} | ![](img/qrcode_samszo.github.ioGTNumGenial.png){height=120} |
 |-----------|-----------|-----------|
 
 

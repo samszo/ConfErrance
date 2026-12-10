@@ -15,7 +15,7 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
      inkscape:zoom="3.2510296"
-     inkscape:cx="1651.7844"
+     inkscape:cx="1576.7313"
      inkscape:window-width="1920"
      inkscape:window-height="1022"
      inkscape:window-x="1920"
@@ -29,7 +29,7 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      id="namedview1"
-     inkscape:cy="536.29164"
+     inkscape:cy="522.75747"
      inkscape:current-layer="svg1"
      showguides="true"><sodipodi:guide
        position="496.9417,1234.4969"
@@ -67732,7 +67732,7 @@
          x="0"
          y="0">nouvelles lectures</tspan></text></g><g
      id="g47"
-     onclick="showCache('image1-9')"><image
+     onclick="showCache('image1-9');encadre(this);"><image
        width="1"
        height="1"
        style="image-rendering:optimizeSpeed"
@@ -67795,7 +67795,7 @@
          x="0"
          y="0">d'annotation</tspan></text></g><g
      id="g49"
-     onclick="cache('image1-9');showCache('image1-0');"><path
+     onclick="decadre('g47');cache('image1-9');showCache('image1-0');encadre(this);"><path
        id="path7"
        d="M 0,0 11.5,7 0,14 Z"
        style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
@@ -67863,7 +67863,7 @@
          dx="0 0 0 -0.77246082"
          y="0">4. Analyser</tspan></text></g><g
      id="g51"
-     onclick="cache('image1-0');showCache('image1-3');"><image
+     onclick="decadre('g49');cache('image1-0');showCache('image1-3');encadre(this);"><image
        width="1"
        height="1"
        style="image-rendering:optimizeSpeed"
@@ -67899,7 +67899,7 @@
            x="0"
            y="0">thèmes, RAG</tspan></text></g></g><g
      id="g53"
-     onclick="cache('image1-3');showCache('image1-37');"><path
+     onclick="decadre('g51');cache('image1-3');showCache('image1-37');encadre(this);"><path
        id="path19"
        d="M 0,0 11.5,7 0,14 Z"
        style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
@@ -68086,7 +68086,7 @@
          x="0"
          y="0">nouvelle conception</tspan></text></g><g
      id="g66"
-     onclick="showCache('image1-91');"><image
+     onclick="showCache('image1-91');encadre(this);"><image
        width="1"
        height="1"
        style="image-rendering:optimizeSpeed"
@@ -68129,7 +68129,7 @@
            x="0"
            y="0">individuel</tspan></text></g></g><g
      id="g67"
-     onclick="cache('image1-91');showCache('image1-1');"><image
+     onclick="decadre('g66');cache('image1-91');showCache('image1-1');encadre(this);"><image
        width="1"
        height="1"
        style="image-rendering:optimizeSpeed"
@@ -68232,7 +68232,7 @@
          x="0"
          y="0">présentation</tspan></text></g><g
      id="g68"
-     onclick="cache('image1-1');showCache('image1-2');"><path
+     onclick="decadre('image49');cache('image1-1');showCache('image1-2');encadre(this);"><path
        id="path25-2"
        d="M 0,0 11.5,7 0,14 Z"
        style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
@@ -68281,7 +68281,7 @@
            x="0"
            y="0">d'évaluation</tspan></text></g></g><g
      id="g69"
-     onclick="cache('image1-2');showCache('image1-8');"><image
+     onclick="decadre('g68');cache('image1-2');showCache('image1-8');encadre(this);"><image
        width="1"
        height="1"
        style="image-rendering:optimizeSpeed"
@@ -68532,7 +68532,7 @@
          x="0"
          y="0">nouvelle conception</tspan></text></g><g
      id="g77"
-     onclick="showCache('image1-02');"><image
+     onclick="showCache('image1-02');encadre(this);"><image
        width="1"
        height="1"
        style="image-rendering:optimizeSpeed"
@@ -68560,7 +68560,7 @@
            x="0"
            y="0">cahier des charges</tspan></text></g></g><g
      id="g78"
-     onclick="cache('image1-02');showCache('image1-50');"><image
+     onclick="decadre('g77');cache('image1-02');showCache('image1-50');encadre(this);"><image
        width="1"
        height="1"
        style="image-rendering:optimizeSpeed"
@@ -68599,7 +68599,7 @@
            x="0"
            y="0">techniques</tspan></text></g></g><g
      id="g79"
-     onclick="cache('image1-50');showCache('image1-87');"><path
+     onclick="decadre('g78');cache('image1-50');showCache('image1-87');encadre(this);"><path
        id="path7-2"
        d="M 0,0 11.5,7 0,14 Z"
        style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
@@ -68631,7 +68631,7 @@
            x="0"
            y="0">environnemnt LOD</tspan></text></g></g><g
      id="g80"
-     onclick="cache('image1-87');showCache('image1-19');"><path
+     onclick="decadre('g79');cache('image1-87');showCache('image1-19');encadre(this);"><path
        id="path11-5"
        d="M 0,0 11.5,7 0,14 Z"
        style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
@@ -68746,7 +68746,7 @@
          x="0"
          y="0">présentation</tspan></text></g><g
      id="g81"
-     onclick="cache('image1-52');showCache('image1-11');"><path
+     onclick="decadre('g80');cache('image1-52');showCache('image1-11');encadre(this);"><path
        id="path33-1"
        d="M 0,0 11.5,7 0,14 Z"
        style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
