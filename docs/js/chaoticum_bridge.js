@@ -16,6 +16,9 @@
     Un élément sans id est désigné par k, son rang dans document.querySelectorAll(ALL).
     Au rejeu, exécute les commandes reçues ({ chaoticum: "svg-slides-command", command, ... }) :
     les mêmes (scroll, encadre, decadre compris), plus click { n } (n-ième élément [onclick] du SVG) et mute { muted }.
+    Toujours (séance, rejeu, aperçu de l'éditeur) : translate { texts: { id: texte } } remplace le contenu des
+    <text>/<tspan> désignés par leur traduction (les textes remplacés auparavant sont d'abord rétablis ;
+    texts vide = version originale).
 
     Chargé automatiquement par svg_slides*.js quand la page est dans un iframe ; sans effet sinon.
 */
@@ -123,6 +126,19 @@
 	}
 	var muted = false;
 
+	// traduction de la diapo : contenu d'origine gardé pour pouvoir le rétablir
+	var originals = {};
+	function translateTexts(texts) {
+		for (var id in originals) { var o = document.getElementById(id); if (o) o.textContent = originals[id]; }
+		originals = {};
+		for (var k in texts || {}) {
+			var el = document.getElementById(k);
+			if (!validId(k) || typeof texts[k] !== "string" || !el || !/^(text|tspan)$/i.test(el.tagName) || el.querySelector("tspan")) continue;
+			originals[k] = el.textContent;
+			el.textContent = texts[k];
+		}
+	}
+
 	// commandes du lecteur (rejeu)
 	window.addEventListener("message", function (e) {
 		var m = e.data;
@@ -156,6 +172,7 @@
 					break;
 				}
 				case "mute": muted = !!m.muted; setMuted(muted); break;
+				case "translate": translateTexts(m.texts); break;
 			}
 		} catch (err) { console.warn("chaoticum : commande non appliquée", m.command, err); }
 		replaying = false;
