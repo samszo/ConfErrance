@@ -36,8 +36,14 @@ format:
 |-----------|-----------|-----------|-----------|-----------|-----------|
 
 ## Présentation Nada Chaar
+```{=html}
+<embed src="docs/formationIA-2026-5/Formation_Paris8_N.Chaar_Apprendre_Ecrire.pdf" width="800px" height="600px" />
+```
 
 ## Présentation Baptiste Jacquet
+```{=html}
+<embed src="docs/formationIA-2026-5/FormationIAseance5_BaptisteJacquet.pdf" width="800px" height="600px" />
+```
 
 ## Présentation Claire Larsonneur
 
