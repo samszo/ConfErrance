@@ -46,6 +46,9 @@ format:
 ```
 
 ## Présentation Claire Larsonneur
+```{=html}
+<embed src="docs/formationIA-2026-5/FormationIAseance5_ClaireLarsonneur.pdf" width="800px" height="600px" />
+```
 
 ## Présentation Samuel Szoniecky
 
