@@ -35,9 +35,12 @@ format:
 | ![](img/logo_paris8_Couleurs.png){height=80} | ![](img/logo-CIRCEFT-ESCOL.png){height=80} | ![](img/logo-chart2.png){height=80} | ![](img/logo-transcrit.png){height=80} | ![](img/logo-para-outlines.png){height=80} | ![](img/qrcode_samszo.github.ioFormationIA2026-5.png){height=120} |
 |-----------|-----------|-----------|-----------|-----------|-----------|
 
-## Présentation Nada Chaar
+## Présentation Samuel Szoniecky
+
+[Voir en plein écran](formationIA-2026-5/slide.html){target="_blank"}
+
 ```{=html}
-<embed src="docs/formationIA-2026-5/Formation_Paris8_N.Chaar_Apprendre_Ecrire.pdf" width="800px" height="600px" />
+<iframe width="800" height="600" src="formationIA-2026-5/slide.html" title="Support de présentation"></iframe>
 ```
 
 ## Présentation Baptiste Jacquet
@@ -45,17 +48,14 @@ format:
 <embed src="docs/formationIA-2026-5/FormationIAseance5_BaptisteJacquet.pdf" width="800px" height="600px" />
 ```
 
+## Présentation Nada Chaar
+```{=html}
+<embed src="docs/formationIA-2026-5/Formation_Paris8_N.Chaar_Apprendre_Ecrire.pdf" width="800px" height="600px" />
+```
+
 ## Présentation Claire Larsonneur
 ```{=html}
 <embed src="docs/formationIA-2026-5/FormationIAseance5_ClaireLarsonneur.pdf" width="800px" height="600px" />
-```
-
-## Présentation Samuel Szoniecky
-
-[Voir en plein écran](formationIA-2026-5/slide.html){target="_blank"}
-
-```{=html}
-<iframe width="800" height="600" src="formationIA-2026-5/slide.html" title="Support de présentation"></iframe>
 ```
 
 
